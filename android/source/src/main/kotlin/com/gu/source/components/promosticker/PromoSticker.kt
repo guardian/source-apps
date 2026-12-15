@@ -23,6 +23,8 @@ import androidx.compose.ui.unit.sp
 import com.gu.source.Source
 import com.gu.source.daynight.AppColour
 import com.gu.source.daynight.AppColourMode
+import com.gu.source.foundation.palette.BrandAlt300
+import com.gu.source.foundation.palette.BrandAlt400
 import com.gu.source.foundation.palette.Labs200
 import com.gu.source.foundation.palette.Labs700
 import com.gu.source.foundation.palette.Lifestyle300
@@ -30,6 +32,7 @@ import com.gu.source.foundation.palette.Lifestyle400
 import com.gu.source.foundation.palette.Lifestyle800
 import com.gu.source.foundation.palette.Neutral0
 import com.gu.source.foundation.palette.Neutral100
+import com.gu.source.foundation.palette.Neutral7
 import com.gu.source.foundation.palette.Neutral97
 import com.gu.source.foundation.palette.News300
 import com.gu.source.foundation.palette.News400
@@ -110,6 +113,18 @@ enum class PromoStickerStyle(
         textColour = AppColour(
             light = Source.Palette.Neutral97,
             dark = Source.Palette.Labs200,
+        ),
+    ),
+
+    /** Sticker style used to highlight revenue information. */
+    Revenue(
+        fillColour = AppColour(
+            light = Source.Palette.BrandAlt400,
+            dark = Source.Palette.BrandAlt300,
+        ),
+        textColour = AppColour(
+            light = Source.Palette.Neutral7,
+            dark = Source.Palette.Neutral7,
         ),
     ),
 }
