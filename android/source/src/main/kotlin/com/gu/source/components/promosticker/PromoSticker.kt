@@ -116,6 +116,7 @@ enum class PromoStickerStyle(
         ),
     ),
 
+    /** Sticker style used to highlight revenue information. */
     Revenue(
         fillColour = AppColour(
             light = Source.Palette.BrandAlt400,
