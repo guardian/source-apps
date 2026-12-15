@@ -23,8 +23,6 @@ import androidx.compose.ui.unit.sp
 import com.gu.source.Source
 import com.gu.source.daynight.AppColour
 import com.gu.source.daynight.AppColourMode
-import com.gu.source.foundation.palette.Brand300
-import com.gu.source.foundation.palette.Brand400
 import com.gu.source.foundation.palette.BrandAlt300
 import com.gu.source.foundation.palette.BrandAlt400
 import com.gu.source.foundation.palette.Labs200
