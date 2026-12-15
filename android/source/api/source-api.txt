@@ -325,6 +325,7 @@ package com.gu.source.components.promosticker {
     enum_constant public static final com.gu.source.components.promosticker.PromoStickerStyle Error;
     enum_constant public static final com.gu.source.components.promosticker.PromoStickerStyle Info;
     enum_constant public static final com.gu.source.components.promosticker.PromoStickerStyle Lifestyle;
+    enum_constant public static final com.gu.source.components.promosticker.PromoStickerStyle Revenue;
     enum_constant public static final com.gu.source.components.promosticker.PromoStickerStyle Success;
   }
 
