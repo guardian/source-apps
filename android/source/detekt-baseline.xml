@@ -3,6 +3,7 @@
   <ManuallySuppressedIssues/>
   <CurrentIssues>
     <ID>CognitiveComplexMethod:SourceChip.kt$private fun getSpacing( size: SourceChip.Size, leadingDecoration: ChipDecoration, hasTrailDecoration: Boolean, hasText: Boolean, ): Spacing</ID>
+    <ID>LongMethod:ButtonColours.kt$internal fun SourceButton.Priority.toColours(theme: Source.Theme)</ID>
     <ID>MagicNumber:AddToBasket.kt$0xFF052962</ID>
     <ID>MagicNumber:AddToBasket.kt$10.313f</ID>
     <ID>MagicNumber:AddToBasket.kt$10.776f</ID>

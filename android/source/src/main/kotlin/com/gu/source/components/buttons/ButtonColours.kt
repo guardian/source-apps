@@ -47,13 +47,10 @@ data class ButtonColours(
     )
 }
 
-@Suppress("CyclomaticComplexMethod", "LongMethod")
 /**
  * Maps a [SourceButton.Priority] to a set of colours based on the theme.
  */
-internal fun SourceButton.Priority.toColours(
-    theme: Source.Theme,
-) = when (theme) {
+internal fun SourceButton.Priority.toColours(theme: Source.Theme) = when (theme) {
     Core -> when (this) {
         PrimaryOnWhite -> {
             ButtonColours(
