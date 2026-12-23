@@ -7,6 +7,7 @@
 import SwiftUI
 
 public extension Image {
+    @available(*, deprecated, message: "Replace with `Image(name, bundle: .source)`")
     init(source: SourceIcon) {
         self.init(
             source.imageName,
@@ -407,7 +408,7 @@ extension SourceIcon {
         ) {
             ForEach(SourceIcon.allCases, id:\.self) { icon in
                 HStack {
-                    Image(source: icon)
+                    Image(icon.imageName, bundle: .module)
                         .tint(.primary)
                     Text(icon.imageName)
                     Spacer()

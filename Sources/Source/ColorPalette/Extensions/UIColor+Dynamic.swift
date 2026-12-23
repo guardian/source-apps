@@ -63,6 +63,7 @@ extension Color {
 #endif
 
 extension PlatformColor {
+    @available(*, deprecated, message: "Replace with `UIColor(named: name, in: .source)` or `NSColor(named: name, bundle: .source)`")
     class func colorFromBundle(named: String) -> PlatformColor? {
 #if canImport(UIKit)
         return UIColor(named: named, in: .module, compatibleWith: .none)
