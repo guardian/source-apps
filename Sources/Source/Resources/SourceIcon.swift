@@ -15,6 +15,20 @@ public extension Image {
     }
 }
 
+#if canImport(UIKit)
+import UIKit
+
+public extension UIImage {
+    convenience init?(source: SourceIcon, compatibleWith traits: UITraitCollection? = nil) {
+        self.init(named: source.imageName, in: .module, compatibleWith: traits)
+    }
+
+    convenience init?(source: SourceIcon, with configuration: UIImage.Configuration?) {
+        self.init(named: source.imageName, in: .module, with: configuration)
+    }
+}
+#endif
+
 public enum SourceIcon: CaseIterable {
     case alertTriangle
     case directDebitWide

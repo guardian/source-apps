@@ -22,6 +22,10 @@ let package = Package(
         // Targets can depend on other targets in this package and products from dependencies.
         .target(
             name: "Source",
-            dependencies: [.product(name: "GuardianFonts", package: "fonts")])
+            dependencies: [.product(name: "GuardianFonts", package: "fonts")],
+            resources: [
+                .process("Resources/Images.xcassets"),
+                .process("ColorPalette/Palette.xcassets")
+            ])
     ]
 )
